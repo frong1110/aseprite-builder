@@ -56,8 +56,8 @@ jobs:
           -DENABLE_UI=${{ matrix.enable_ui }} \
           -DENABLE_CCACHE=$enable_ccache \
           -DLAF_BACKEND=skia \
-          -DSKIA_DIR=D:/a/aseprite-builder/aseprite-builder/skia
-          -DSKIA_LIBRARY_DIR=D:/a/aseprite-builder/aseprite-builder/skia/out/Release-x64
+          -DSKIA_DIR=D:/a/aseprite-builder/aseprite-builder/skia \
+          -DSKIA_LIBRARY_DIR=D:/a/aseprite-builder/aseprite-builder/skia/out/Release-x64 \
           -DSKIA_LIBRARY=D:/a/aseprite-builder/aseprite-builder/skia/out/Release-x64/skia.lib
 
     - name: 编译
